@@ -1,0 +1,54 @@
+name: delivery_hub
+description: >
+  DeliveryHub — Flutter POC demonstrating secure OAuth2/OIDC (Authorization
+  Code + PKCE) integration with Keycloak, consumed through an IBM API
+  Connect gateway. Built to showcase Clean Architecture, BLoC/Cubit state
+  management, and production-grade token lifecycle handling.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State management
+  flutter_bloc: ^8.1.5
+  equatable: ^2.0.5
+
+  # Networking
+  dio: ^5.4.3+1
+
+  # OAuth2 / OpenID Connect (Authorization Code + PKCE)
+  # NOTE: FlutterAppAuthUserCancelledException (used in
+  # keycloak_auth_datasource.dart) was only introduced in 7.0.1 — this
+  # must stay >=7.0.1, not ^6.x.
+  flutter_appauth: ^9.0.0
+
+  # Secure token persistence
+  flutter_secure_storage: ^9.2.2
+
+  # Dependency Injection
+  get_it: ^7.7.0
+
+  # JWT decoding (client-side, for reading claims — never for trust decisions)
+  jwt_decoder: ^2.0.1
+
+  # Value types / functional error handling
+  dartz: ^0.10.1
+
+  # Utilities
+  intl: ^0.19.0
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  bloc_test: ^9.1.7
+  mocktail: ^1.0.4
+
+flutter:
+  uses-material-design: true

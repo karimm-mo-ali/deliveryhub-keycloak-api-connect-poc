@@ -1,0 +1,15 @@
+
+# IDE
+.idea/
+*.iml
+
+# Flutter / Dart
+.dart_tool/
+.packages
+.pub/
+build/
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
